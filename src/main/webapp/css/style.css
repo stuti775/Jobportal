@@ -1,0 +1,29 @@
+body{
+    font-family: Arial, sans-serif;
+}
+
+.hero-section{
+    height: 90vh;
+    background: linear-gradient(
+        rgba(0,0,0,0.6),
+        rgba(0,0,0,0.6)
+    ),
+    url('https://images.unsplash.com/photo-1521737604893-d14cc237f11d?q=80&w=1200');
+
+    background-size: cover;
+    background-position: center;
+}
+
+.register-card{
+    width: 450px;
+    border-radius: 15px;
+}
+
+.card{
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.card:hover{
+    transform: translateY(-5px);
+}
